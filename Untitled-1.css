@@ -1,0 +1,213 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #173b2d;
+    line-height: 1.8;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #073b2a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 4px solid #d4af37;
+}
+
+header h1 {
+    color: #d4af37;
+    font-size: 36px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background-color: #0b4d38;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+
+/* HORUDHAC */
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fffaf0;
+}
+
+.welcome {
+    color: #b08a19;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+
+/* SAWIRKA */
+
+.my-photo {
+    width: 260px;
+    height: 330px;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto;
+    border-radius: 25px;
+    border: 4px solid #d4af37;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.hero h2 {
+    color: #073b2a;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+
+/* SECTIONS */
+
+section {
+    padding: 60px 20px;
+}
+
+section > h2 {
+    text-align: center;
+    color: #073b2a;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+
+/* CARDS */
+
+.card {
+    background-color: white;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #d4af37;
+    box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #b08a19;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+/* ARABIC */
+
+.arabic {
+    direction: rtl;
+    text-align: center;
+    font-size: 28px;
+    line-height: 2.2;
+    margin: 20px 0;
+}
+
+
+/* QURAAN */
+
+#quraan {
+    background-color: #073b2a;
+    color: white;
+}
+
+#quraan > h2 {
+    color: #d4af37;
+}
+
+
+/* SUNNO */
+
+.grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.grid .card {
+    margin: 0;
+}
+
+
+/* DUCO */
+
+.dua {
+    text-align: center;
+    background-color: #fffaf0;
+    border-top: 3px solid #d4af37;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #073b2a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p:last-child {
+    color: #d4af37;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .my-photo {
+        width: 220px;
+        height: 280px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .arabic {
+        font-size: 23px;
+    }
+}
